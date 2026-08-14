@@ -1,0 +1,286 @@
+.attendance-marking-container {
+    padding: 1.5rem;
+    padding-bottom: 8rem;
+}
+
+.marking-controls {
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.control-group label {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.control-group input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-weight: 600;
+}
+
+.control-group input:focus {
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.session-toggle {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.375rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.session-toggle button {
+    flex: 1;
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+}
+
+.session-toggle button.active {
+    background: var(--primary-gradient);
+    color: white;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.warning-box {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--warning);
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.marking-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.marking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+}
+
+.marking-item {
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.marking-item.present {
+    border-left: 4px solid var(--success);
+}
+
+.marking-item.absent {
+    border-left: 4px solid var(--danger);
+    background: rgba(239, 68, 68, 0.05);
+}
+
+.marking-item .name {
+    font-weight: 600;
+    display: block;
+}
+
+.marking-item .roll {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.status-text {
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.save-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid var(--border-color);
+    background: white;
+    z-index: 30;
+}
+
+.count-summary {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.full-width {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* Summary View Styles */
+.attendance-summary-container {
+    padding: 1.5rem;
+}
+
+.summary-card {
+    padding: 2rem;
+    border-radius: var(--radius-xl);
+}
+
+.summary-details {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.detail-item .label {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.detail-item .value {
+    font-weight: 600;
+}
+
+.absentees-section {
+    margin-bottom: 2rem;
+}
+
+.absentees-section h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.absentees-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background: rgba(0, 0, 0, 0.03);
+    padding: 1rem;
+    border-radius: var(--radius-md);
+}
+
+.absentee-item {
+    font-size: 0.9375rem;
+}
+
+.no-absentees {
+    text-align: center;
+    color: var(--success);
+    font-weight: 600;
+}
+
+.summary-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-copy,
+.btn-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+}
+
+.btn-copy {
+    background: white;
+    color: var(--bg-color);
+    border: none;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.footer-actions {
+    display: flex;
+    gap: 0.75rem;
+    width: 100%;
+}
+
+.footer-actions button {
+    flex: 1;
+}
+
+.btn-danger-outline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.5rem;
+    border-radius: var(--radius-md);
+    /* Match global btn-primary */
+    font-weight: 700;
+    font-size: 0.875rem;
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    background: transparent;
+    transition: all 0.2s ease;
+}
+
+.btn-danger-outline:hover {
+    background: rgba(239, 68, 68, 0.1);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+}
+
+.btn-block-primary {
+    width: 100%;
+    padding: 1.25rem;
+    background: var(--primary);
+    color: white;
+    border-radius: var(--radius-lg);
+    font-weight: 700;
+}

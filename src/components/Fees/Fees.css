@@ -1,0 +1,379 @@
+.fees-container {
+    padding-bottom: 7rem;
+}
+
+.classes-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 1rem;
+}
+
+.class-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.class-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateX(4px);
+}
+
+.class-info {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.class-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--primary);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.class-info h3 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: white;
+}
+
+.student-count {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.default-fee-label {
+    font-size: 0.75rem;
+    color: var(--success);
+    font-weight: 700;
+    margin-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.class-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.settings-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+}
+
+.settings-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    transform: rotate(90deg);
+}
+
+.chevron {
+    color: var(--text-muted);
+}
+
+.helper-text {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.75rem;
+    line-height: 1.4;
+}
+
+.empty-state {
+    margin-top: 2rem;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+    border-radius: var(--radius-xl);
+}
+
+.icon-gold {
+    color: var(--accent);
+    filter: drop-shadow(0 0 15px rgba(245, 158, 11, 0.3));
+}
+
+.empty-state h3 {
+    font-size: 1.25rem;
+    color: white;
+}
+
+.empty-state p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ── Tabs ── */
+.fees-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    background: rgba(255,255,255,0.04);
+    border-radius: var(--radius-md);
+    padding: 4px;
+}
+
+.fees-tab {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 0.5rem 0.75rem;
+    border-radius: calc(var(--radius-md) - 2px);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.fees-tab.active {
+    background: var(--primary);
+    color: white;
+}
+
+/* ── Payment History ── */
+.payment-history-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding-top: 1rem;
+}
+
+.history-class-group {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.history-class-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.history-class-header h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+    flex: 1;
+}
+
+.history-count {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    background: rgba(255,255,255,0.06);
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.history-table {
+    padding: 0 0.25rem 0.5rem;
+}
+
+.history-table-head {
+    display: grid;
+    grid-template-columns: 1.8fr 1.4fr 0.9fr 1.1fr 0.8fr;
+    padding: 0.6rem 1rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+}
+
+.history-table-row {
+    display: grid;
+    grid-template-columns: 1.8fr 1.4fr 0.9fr 1.1fr 0.8fr;
+    align-items: center;
+    padding: 0.65rem 1rem;
+    border-radius: var(--radius-md);
+    transition: background 0.2s;
+    font-size: 0.82rem;
+}
+
+.history-table-row:hover {
+    background: rgba(255,255,255,0.04);
+}
+
+.ht-student {
+    color: white;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ht-month {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+}
+
+.ht-amount {
+    color: var(--success);
+    font-weight: 700;
+}
+
+.ht-date {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+}
+
+.tab-badge {
+    background: rgba(255,255,255,0.25);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+
+.fees-tab.active .tab-badge {
+    background: rgba(255,255,255,0.3);
+}
+
+.no-payments-text {
+    padding: 0.75rem 1.25rem 1rem;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+}
+
+/* ── Grand Total Banner ── */
+.history-grand-total {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-lg);
+    gap: 0.6rem;
+    margin-bottom: 0.25rem;
+}
+
+.hgt-month-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-muted);
+}
+
+.hgt-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.hgt-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    flex: 1;
+    color: var(--text-muted);
+}
+
+.hgt-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+}
+
+.hgt-value {
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.hgt-divider {
+    width: 1px;
+    height: 36px;
+    background: rgba(255,255,255,0.08);
+}
+
+.hgt-value.collected { color: var(--success); }
+.hgt-value.pending   { color: #f59e0b; }
+.hgt-value.expected  { color: var(--primary); }
+
+/* ── Per-class Fee Summary Strip ── */
+.class-fee-summary-strip {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    padding: 0.7rem 1.25rem;
+    background: rgba(255,255,255,0.03);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    position: relative;
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+}
+
+.cfs-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    flex: 1;
+    min-width: 70px;
+}
+
+.cfs-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+}
+
+.cfs-value {
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.cfs-value.collected { color: var(--success); }
+.cfs-value.pending   { color: #f59e0b; }
+.cfs-value.expected  { color: rgba(255,255,255,0.75); }
+
+.cfs-sep {
+    width: 1px;
+    height: 30px;
+    background: rgba(255,255,255,0.07);
+    margin: 0 0.85rem;
+}
+
+.cfs-progress-wrap {
+    width: 100%;
+    height: 4px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 0.35rem;
+}
+
+.cfs-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--success), #34d399);
+    border-radius: 999px;
+    transition: width 0.5s ease;
+}

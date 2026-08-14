@@ -1,0 +1,403 @@
+.staff-history-container {
+    padding: 1rem;
+    padding-bottom: 7rem;
+}
+
+.history-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+.staff-stats-card {
+    padding: 1.5rem;
+    border-radius: var(--radius-xl);
+}
+
+.staff-stats-card .title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.staff-stats-card h3 {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.stats-display-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.stat-block {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-block .v {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: white;
+}
+
+.stat-block .l {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 0.25rem;
+}
+
+.stat-block.morning-accent {
+    border-bottom: 3px solid #f59e0b;
+}
+
+.stat-block.evening-accent {
+    border-bottom: 3px solid #818cf8;
+}
+
+.stat-block.total-accent {
+    background: rgba(99, 102, 241, 0.1);
+    border-bottom: 3px solid var(--primary);
+}
+
+.calendar-section {
+    padding: 1.5rem;
+    border-radius: var(--radius-xl);
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.calendar-grid.staff-cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+}
+
+.calendar-day.staff-day {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    position: relative;
+    cursor: pointer;
+}
+
+.calendar-day.staff-day.came {
+    background: rgba(16, 185, 129, 0.05);
+    border-color: rgba(16, 185, 129, 0.2);
+}
+
+.calendar-day.staff-day.selected {
+    border-color: var(--primary);
+    background: rgba(99, 102, 241, 0.1);
+}
+
+.day-num {
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.session-indicators {
+    display: flex;
+    gap: 2px;
+    margin-top: 4px;
+}
+
+.s-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.s-dot.morning {
+    background: #f59e0b;
+    box-shadow: 0 0 8px #f59e0b;
+}
+
+.s-dot.evening {
+    background: #818cf8;
+    box-shadow: 0 0 8px #818cf8;
+}
+
+.calendar-legend-staff {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.leg-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.dot.came {
+    background: #10b981;
+}
+
+.dot.morning {
+    background: #f59e0b;
+}
+
+.dot.evening {
+    background: #818cf8;
+}
+
+.dot.empty {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--border-color);
+}
+
+.day-sessions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.session-item-card {
+    border-left-width: 4px;
+    border-left-style: solid;
+}
+
+.session-item-card:has(.sun-icon) {
+    border-left-color: #f59e0b;
+}
+
+.session-item-card:has(.moon-icon) {
+    border-left-color: #818cf8;
+}
+
+.session-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.session-label {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+    flex: 1;
+}
+
+.sun-icon {
+    color: #f59e0b;
+}
+
+.moon-icon {
+    color: #818cf8;
+}
+
+.staff-attend-detail {
+    padding: 1.5rem;
+    border-radius: var(--radius-xl);
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-left: 4px solid #10b981;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.detail-row strong {
+    color: white;
+}
+
+.status-badge-present {
+    align-self: flex-start;
+    padding: 6px 12px;
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.date-details-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.date-details-header h4 {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* Monthly Stats Banner */
+.month-stats-banner {
+    padding: 1.25rem;
+    border-radius: var(--radius-xl);
+    background: rgba(99, 102, 241, 0.05);
+    border-left: 4px solid var(--primary);
+}
+
+.month-stats-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.m-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.m-stat .m-val {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: white;
+}
+
+.m-stat .m-lbl {
+    font-size: 0.625rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.m-stat.highlight .m-val {
+    color: var(--primary);
+}
+
+/* Edit Attendance Button */
+.edit-attendance-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    border-radius: var(--radius-sm);
+    color: var(--primary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+
+.edit-attendance-btn:hover {
+    background: rgba(99, 102, 241, 0.2);
+    border-color: var(--primary);
+    transform: translateY(-1px);
+}
+
+/* Readonly Input */
+.readonly-input {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.readonly-input:focus {
+    outline: none;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Fix select dropdown option visibility */
+.modal-content select option {
+    background: #1e2235;
+    color: #fff;
+}
+
+/* Future day on calendar */
+.calendar-day.staff-day.future-day {
+    opacity: 0.3;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* No attendance message */
+.no-attendance-msg {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius-xl);
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    gap: 1rem;
+}
+
+.no-attendance-msg .btn-primary.sm {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Add Session button in date details header */
+.add-session-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: auto;
+    padding: 0.4rem 0.9rem;
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid rgba(99, 102, 241, 0.4);
+    border-radius: var(--radius-sm);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-session-btn:hover {
+    background: rgba(99, 102, 241, 0.25);
+    border-color: var(--primary);
+}
+
+.selected-date-details {
+    padding: 1.25rem;
+    background: rgba(255,255,255,0.02);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-color);
+}

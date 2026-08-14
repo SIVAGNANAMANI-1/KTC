@@ -1,0 +1,287 @@
+.past-member-container {
+    padding: 1rem;
+    padding-bottom: 5rem;
+}
+
+/* ─── Section Dropdowns ────────────────────────── */
+.past-section {
+    margin-bottom: 1rem;
+}
+
+.section-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.section-toggle:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-1px);
+}
+
+.section-toggle.open {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.toggle-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.toggle-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.toggle-icon.student-icon {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.2));
+    color: #a78bfa;
+}
+
+.toggle-icon.staff-icon {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(52, 211, 153, 0.2));
+    color: #34d399;
+}
+
+.toggle-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.toggle-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.toggle-count {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.chevron-wrap {
+    color: var(--text-muted);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+}
+
+.chevron-wrap.rotated {
+    transform: rotate(180deg);
+}
+
+/* ─── Section Content ────────────────────────── */
+.section-content {
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-top: none;
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+@keyframes expandIn {
+    from {
+        opacity: 0;
+        max-height: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        max-height: 1500px;
+        transform: translateY(0);
+    }
+}
+
+.animate-expand {
+    animation: expandIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    overflow: hidden;
+}
+
+/* ─── Section Search ────────────────────────── */
+.section-search {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.6rem 1rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-md);
+    margin-bottom: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.section-search:focus-within {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: var(--primary);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.section-search .search-icon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.section-search input {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 0;
+    color: white;
+    font-size: 0.875rem;
+    outline: none;
+}
+
+.section-search input::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* ─── Member Cards ────────────────────────── */
+.member-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.member-card {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+}
+
+.member-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateX(3px);
+}
+
+.member-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.member-avatar.archived-student {
+    background: rgba(99, 102, 241, 0.1);
+    color: rgba(139, 92, 246, 0.6);
+}
+
+.member-avatar.archived-staff {
+    background: rgba(16, 185, 129, 0.1);
+    color: rgba(52, 211, 153, 0.6);
+}
+
+.member-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.member-info h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.member-subtitle {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+/* ─── Left Date Badge ────────────────────────── */
+.left-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.68rem;
+    color: #f97316;
+    background: rgba(249, 115, 22, 0.08);
+    padding: 2px 8px;
+    border-radius: 20px;
+    border: 1px solid rgba(249, 115, 22, 0.15);
+    width: fit-content;
+    margin-top: 2px;
+    font-weight: 500;
+}
+
+/* ─── Member Actions ────────────────────────── */
+.member-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.action-btn {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+}
+
+.action-btn.rejoin {
+    color: var(--primary);
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.action-btn.rejoin:hover {
+    background: var(--primary);
+    color: white;
+    transform: scale(1.1);
+}
+
+.action-btn.delete {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.action-btn.delete:hover {
+    background: #ef4444;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* ─── Empty State ────────────────────────── */
+.empty-state {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: var(--text-muted);
+}
+
+.empty-icon {
+    margin-bottom: 0.75rem;
+    opacity: 0.15;
+}
+
+.empty-state p {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}

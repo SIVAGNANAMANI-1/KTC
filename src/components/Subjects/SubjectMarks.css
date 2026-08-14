@@ -1,0 +1,669 @@
+.subject-marks-container {
+    padding: 1rem;
+}
+
+/* ── Subject Grid ── */
+.subjects-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.subject-card {
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.subject-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateX(4px);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.subject-icon {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.125rem;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    flex-shrink: 0;
+}
+
+.subject-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.subject-info h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.subject-info span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.subject-actions {
+    display: flex;
+    gap: 0.25rem;
+    flex-shrink: 0;
+}
+
+/* ── Marks Entry View ── */
+.marks-entry-container {
+    padding: 1rem;
+}
+
+.marks-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    margin-bottom: 1.5rem;
+}
+
+.marks-controls .control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.marks-controls .control-group label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.marks-controls .control-row {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+.marks-controls .control-row .control-group {
+    flex: 1;
+}
+
+.total-marks-input {
+    width: 100%;
+}
+
+.chapter-input {
+    width: 100%;
+}
+
+/* ── Marks List ── */
+.marks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.marks-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    gap: 1rem;
+}
+
+.marks-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1.25rem;
+    border-radius: var(--radius-lg);
+    transition: all 0.2s ease;
+}
+
+.marks-item .student-name {
+    flex: 1;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: white;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.marks-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.marks-input-wrapper input[type="number"] {
+    width: 72px;
+    text-align: center;
+    padding: 0.5rem 0.25rem;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: white;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.marks-input-wrapper input[type="number"]::-webkit-inner-spin-button,
+.marks-input-wrapper input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.marks-input-wrapper input[type="number"]:focus {
+    border-color: var(--primary);
+    background: rgba(99, 102, 241, 0.1);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.marks-total-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* Mark absent indicator */
+.marks-item.student-absent .student-name {
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+/* ── Save Footer (inline, at bottom of list) ── */
+.marks-inline-footer {
+    margin-top: 1rem;
+    margin-bottom: 5rem;
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.marks-inline-footer .stats {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.marks-inline-footer .stats .filled {
+    color: var(--success);
+}
+
+/* ── Marks Summary (after save) ── */
+.marks-summary-container {
+    padding: 1rem;
+}
+
+.marks-summary-card {
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.marks-summary-card .summary-title {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.marks-summary-card .summary-title h2 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: white;
+}
+
+.summary-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-meta .meta-tag {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.75rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.summary-marks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-marks-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.summary-marks-item .student-name {
+    font-weight: 600;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.summary-marks-item .student-marks {
+    font-weight: 800;
+    font-size: 0.95rem;
+}
+
+.summary-marks-item .student-marks.high {
+    color: var(--success);
+}
+
+.summary-marks-item .student-marks.medium {
+    color: var(--accent);
+}
+
+.summary-marks-item .student-marks.low {
+    color: var(--danger);
+}
+
+.summary-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.summary-actions .btn-copy,
+.summary-actions .btn-whatsapp {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    min-width: 140px;
+}
+
+.summary-actions .btn-copy {
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.summary-actions .btn-copy:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.summary-actions .btn-whatsapp {
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    color: white;
+    text-decoration: none;
+}
+
+.summary-actions .btn-whatsapp:hover {
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Edit Marks Button */
+.btn-edit-marks {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 0.85rem;
+    background: rgba(99, 102, 241, 0.12);
+    color: #818cf8;
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    transition: all 0.2s ease;
+}
+
+.btn-edit-marks:hover {
+    background: rgba(99, 102, 241, 0.2);
+    border-color: rgba(99, 102, 241, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.2);
+}
+
+.btn-block-primary {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    background: var(--primary-gradient);
+    color: white;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+    transition: all 0.2s ease;
+}
+
+.btn-block-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+}
+
+/* ── History Records List ── */
+.history-records {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.history-record-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.history-record-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateX(4px);
+}
+
+.history-record-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.history-record-info .date-label {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: white;
+}
+
+.history-record-info .record-stats {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.record-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.record-delete-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(239, 68, 68, 0.08);
+    color: var(--danger);
+    border: 1px solid rgba(239, 68, 68, 0.15);
+    transition: all 0.2s ease;
+}
+
+.record-delete-btn:hover {
+    background: var(--danger);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+/* Delete Marks Button in Summary */
+.btn-delete-marks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    background: rgba(239, 68, 68, 0.08);
+    color: var(--danger);
+    border: 1px solid rgba(239, 68, 68, 0.15);
+    transition: all 0.2s ease;
+    padding: 0.875rem;
+}
+
+.btn-delete-marks:hover {
+    background: rgba(239, 68, 68, 0.15);
+    border-color: rgba(239, 68, 68, 0.3);
+    transform: translateY(-2px);
+}
+
+.modal-body .subtext {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+/* ── FAB-style Add Subject Button ── */
+.add-subject-fab {
+    position: fixed;
+    bottom: 90px;
+    right: calc(50% - 220px);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+    z-index: 100;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.add-subject-fab:hover {
+    transform: scale(1.1) translateY(-4px);
+    box-shadow: 0 10px 30px rgba(245, 158, 11, 0.5);
+}
+
+@media (max-width: 520px) {
+    .add-subject-fab {
+        right: 1.5rem;
+    }
+
+    .marks-item {
+        padding: 0.75rem 0.875rem;
+        gap: 0.75rem;
+    }
+
+    .marks-item .student-name {
+        white-space: normal;
+        word-break: break-word;
+        font-size: 0.9rem;
+        overflow: visible;
+        text-overflow: clip;
+    }
+
+    .marks-status-dropdown {
+        padding: 0.35rem 0.4rem;
+        font-size: 0.8rem;
+        max-width: 90px;
+    }
+
+    .marks-input-wrapper {
+        gap: 0.35rem;
+    }
+
+    .marks-input-wrapper input[type="number"] {
+        width: 60px;
+        padding: 0.4rem 0.2rem;
+        font-size: 0.95rem;
+    }
+
+    .marks-total-label {
+        font-size: 0.75rem;
+    }
+
+    .status-text-label {
+        min-width: 80px;
+        padding: 0.35rem 0.5rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* ── Empty State ── */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.empty-state .empty-icon {
+    opacity: 0.3;
+    margin-bottom: 1rem;
+}
+
+.empty-state p {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* ── Copy success toast ── */
+.copy-toast {
+    position: fixed;
+    top: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100px);
+    background: var(--success);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-full);
+    font-weight: 700;
+    font-size: 0.85rem;
+    z-index: 10000;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+    animation: toastSlideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.copy-toast.toast-error {
+    background: var(--danger);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+@keyframes toastSlideIn {
+    to {
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+.copy-toast.hide {
+    animation: toastSlideOut 0.3s ease forwards;
+}
+
+@keyframes toastSlideOut {
+    to {
+        transform: translateX(-50%) translateY(-100px);
+        opacity: 0;
+    }
+}
+
+/* ── Status Dropdown & Badge Styles ── */
+.marks-status-dropdown {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: white;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.marks-status-dropdown:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+.marks-status-dropdown option {
+    background-color: #1e293b; /* Dark Slate background */
+    color: #ffffff; /* White text */
+}
+
+.status-text-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.4rem 0.75rem;
+    border-radius: var(--radius-md);
+    text-align: center;
+    min-width: 100px;
+    display: inline-block;
+}
+
+.status-text-label.absent {
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.status-text-label.not_attended {
+    background: rgba(148, 163, 184, 0.15);
+    color: #cbd5e1;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.marks-item.student-absent .student-name {
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.marks-item.student-not-attended .student-name {
+    color: var(--text-muted);
+}

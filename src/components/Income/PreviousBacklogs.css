@@ -1,0 +1,267 @@
+.backlogs-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 0.5rem 2rem 0.5rem;
+}
+
+.backlogs-total-banner {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    padding: 0.6rem 1rem;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    border-radius: var(--radius-md);
+    color: #f87171;
+    font-size: 0.85rem;
+}
+
+.backlogs-total-banner strong {
+    color: #ef4444;
+}
+
+.backlogs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* Class group */
+.backlog-class-group {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.backlog-class-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    background: transparent;
+    border: none;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.backlog-class-header:hover {
+    background: rgba(255,255,255,0.04);
+}
+
+.backlog-class-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.backlog-class-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.backlog-student-count {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    background: rgba(255,255,255,0.06);
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.backlog-class-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-muted);
+}
+
+.backlog-class-due {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f87171;
+}
+
+/* Students list */
+.backlog-students {
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.backlog-student-card {
+    padding: 0.85rem 1.25rem;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.backlog-student-card:last-child {
+    border-bottom: none;
+}
+
+.backlog-student-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.6rem;
+}
+
+.backlog-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.backlog-student-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.backlog-student-name {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+}
+
+.backlog-roll {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.backlog-student-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.1rem;
+}
+
+.backlog-total-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+}
+
+.backlog-total-amt {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #f87171;
+}
+
+/* Month breakdown rows */
+.backlog-months {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding-left: 2.75rem;
+}
+
+.backlog-month-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.4rem 0.75rem;
+    background: rgba(255,255,255,0.03);
+    border-radius: var(--radius-sm);
+    border-left: 2px solid rgba(239, 68, 68, 0.3);
+}
+
+.bm-month {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.bm-right {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.bm-partial-paid {
+    font-size: 0.75rem;
+    color: var(--success);
+    font-weight: 600;
+}
+
+.bm-due {
+    font-size: 0.8rem;
+    color: #f87171;
+    font-weight: 700;
+}
+
+.bm-status {
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    text-transform: capitalize;
+}
+
+.bm-status.unpaid {
+    background: rgba(239, 68, 68, 0.12);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.bm-status.partial {
+    background: rgba(99, 102, 241, 0.12);
+    color: var(--primary);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+/* Collect button on each month row */
+.bm-collect-btn {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--primary);
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.bm-collect-btn:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* Payment success state inside modal */
+.pay-success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 2rem 1rem;
+    color: var(--success);
+}
+
+.pay-success-icon {
+    color: var(--success);
+    filter: drop-shadow(0 0 10px rgba(16,185,129,0.4));
+}
+
+.pay-success p {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--success);
+}
+
+.text-success { color: var(--success); font-weight: 700; }
+.text-danger  { color: #f87171; font-weight: 700; }

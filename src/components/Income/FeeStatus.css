@@ -1,0 +1,327 @@
+.fee-status-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 0.5rem 2rem 0.5rem;
+}
+
+/* Tab bar */
+.fs-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.fs-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fs-tab.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.fs-tab.active.partial {
+  background: rgba(99, 102, 241, 0.85);
+  border-color: var(--primary);
+}
+
+/* Class accordion blocks */
+.fs-class-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.fs-class-block {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.fs-class-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.fs-class-header:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.fs-class-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fs-class-name {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.fs-count-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.fs-count-badge.collected {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--success);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.fs-count-badge.partial {
+  background: rgba(99, 102, 241, 0.15);
+  color: var(--primary);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.fs-count-badge.pending {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--warning);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+/* Student rows */
+.fs-student-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fs-student-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background 0.15s;
+}
+
+.fs-student-row:last-child {
+  border-bottom: none;
+}
+
+.fs-student-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.fs-student-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fs-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.2);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.fs-student-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.fs-student-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.fs-roll {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.fs-student-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.fs-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+}
+
+.fs-status-badge.paid {
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--success);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.fs-status-badge.partial {
+  background: rgba(99, 102, 241, 0.12);
+  color: var(--primary);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+.fs-status-badge.unpaid {
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--warning);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.fs-amounts {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+}
+
+.fs-paid {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.fs-due {
+  color: var(--warning);
+  font-weight: 600;
+}
+
+.icon-paid { color: var(--success); }
+.icon-partial { color: var(--primary); }
+.icon-unpaid { color: var(--warning); }
+
+/* Class detail summary bar */
+.fs-class-summary {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.fs-summary-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.fs-summary-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.fs-summary-val {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.fs-summary-val.collected { color: var(--success); }
+.fs-summary-val.pending   { color: var(--warning); }
+
+/* Individual student card (class detail view) */
+.fs-student-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 0.5rem;
+  transition: background 0.15s;
+}
+
+.fs-student-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.fs-muted {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+/* Remove chevron from class header in tab view (now always expanded) */
+.fs-class-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  text-align: left;
+}
+
+/* Scholarship badge in student rows */
+.fs-student-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.fs-scholarship-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-full);
+  background: rgba(168, 85, 247, 0.15);
+  color: #a855f7;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+/* WhatsApp reminder button */
+.fs-wa-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(37, 211, 102, 0.12);
+  color: #25d366;
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.2rem;
+  white-space: nowrap;
+}
+
+.fs-wa-btn:hover {
+  background: #25d366;
+  color: white;
+  border-color: #25d366;
+}
