@@ -2,7 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { DataProvider, useData } from './context/DataContext';
-import { LogOut, Loader2 } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 
 // Components
 import Login from './components/Auth/Login';
@@ -50,7 +50,7 @@ const LoadingScreen = () => (
 );
 
 const AppContent = () => {
-  const { isAdmin, authLoading, logout } = useAuth();
+  const { isAdmin, authLoading } = useAuth();
   const { isLoading } = useData();
 
   // Wait for Firebase Auth to resolve before rendering routes
@@ -91,12 +91,6 @@ const AppContent = () => {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
 
-      {isAdmin && (
-        <button onClick={logout} className="logout-button-fixed" title="Logout">
-          <LogOut size={18} />
-          <span>Logout</span>
-        </button>
-      )}
       {isAdmin && <Navbar />}
     </div>
   );

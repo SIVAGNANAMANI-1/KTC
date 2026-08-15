@@ -1,7 +1,7 @@
 .backlogs-container {
-    max-width: 700px;
+    max-width: 1280px;
     margin: 0 auto;
-    padding: 0 0.5rem 2rem 0.5rem;
+    padding: 0 0 3rem 0;
 }
 
 .backlogs-total-banner {
@@ -9,29 +9,34 @@
     align-items: center;
     gap: 0.5rem;
     margin-top: 0.75rem;
-    padding: 0.6rem 1rem;
-    background: rgba(239, 68, 68, 0.1);
-    border: 1px solid rgba(239, 68, 68, 0.25);
+    padding: 0.625rem 1rem;
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
     border-radius: var(--radius-md);
-    color: #f87171;
-    font-size: 0.85rem;
+    color: var(--danger);
+    font-size: 0.8125rem;
+    font-weight: 500;
 }
 
 .backlogs-total-banner strong {
-    color: #ef4444;
+    color: var(--danger);
+    font-weight: 700;
 }
 
 .backlogs-list {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    margin-top: 1.5rem;
+    margin-top: 1.25rem;
 }
 
 /* Class group */
 .backlog-class-group {
     border-radius: var(--radius-lg);
+    background: #ffffff;
+    border: 1px solid var(--border-color);
     overflow: hidden;
+    box-shadow: var(--shadow-sm);
 }
 
 .backlog-class-header {
@@ -39,16 +44,16 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1rem 1.25rem;
-    background: transparent;
+    padding: 0.875rem 1.25rem;
+    background: var(--bg-color);
     border: none;
     color: var(--text-main);
     cursor: pointer;
-    transition: background 0.2s;
+    transition: background 0.15s ease-in-out;
 }
 
 .backlog-class-header:hover {
-    background: rgba(255,255,255,0.04);
+    background: #ffffff;
 }
 
 .backlog-class-left {
@@ -58,17 +63,18 @@
 }
 
 .backlog-class-name {
-    font-size: 1rem;
+    font-size: 0.9375rem;
     font-weight: 700;
-    color: white;
+    color: var(--text-main);
 }
 
 .backlog-student-count {
-    font-size: 0.7rem;
+    font-size: 0.6875rem;
     color: var(--text-muted);
-    background: rgba(255,255,255,0.06);
+    background: #ffffff;
+    border: 1px solid var(--border-color);
     padding: 2px 8px;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
 }
 
 .backlog-class-right {
@@ -79,22 +85,22 @@
 }
 
 .backlog-class-due {
-    font-size: 1rem;
+    font-size: 0.9375rem;
     font-weight: 700;
-    color: #f87171;
+    color: var(--danger);
 }
 
 /* Students list */
 .backlog-students {
-    border-top: 1px solid rgba(255,255,255,0.06);
+    border-top: 1px solid var(--border-color);
     display: flex;
     flex-direction: column;
     gap: 0;
 }
 
 .backlog-student-card {
-    padding: 0.85rem 1.25rem;
-    border-bottom: 1px solid rgba(255,255,255,0.04);
+    padding: 0.875rem 1.25rem;
+    border-bottom: 1px solid var(--border-subtle);
 }
 
 .backlog-student-card:last-child {
@@ -105,19 +111,20 @@
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.5rem;
 }
 
 .backlog-avatar {
     width: 34px;
     height: 34px;
     border-radius: 50%;
-    background: rgba(239, 68, 68, 0.15);
-    color: #f87171;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border: 1px solid var(--danger-border);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.85rem;
+    font-size: 0.8125rem;
     font-weight: 700;
     flex-shrink: 0;
 }
@@ -130,13 +137,13 @@
 }
 
 .backlog-student-name {
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: white;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-main);
 }
 
 .backlog-roll {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
 }
 
@@ -150,14 +157,14 @@
 .backlog-total-label {
     font-size: 0.65rem;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.05em;
     color: var(--text-muted);
 }
 
 .backlog-total-amt {
-    font-size: 1rem;
-    font-weight: 800;
-    color: #f87171;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: var(--danger);
 }
 
 /* Month breakdown rows */
@@ -172,15 +179,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0.4rem 0.75rem;
-    background: rgba(255,255,255,0.03);
+    padding: 0.375rem 0.75rem;
+    background: var(--bg-color);
     border-radius: var(--radius-sm);
-    border-left: 2px solid rgba(239, 68, 68, 0.3);
+    border-left: 3px solid var(--danger);
 }
 
 .bm-month {
-    font-size: 0.8rem;
-    color: var(--text-muted);
+    font-size: 0.78rem;
+    color: var(--text-secondary);
     font-weight: 600;
 }
 
@@ -197,52 +204,49 @@
 }
 
 .bm-due {
-    font-size: 0.8rem;
-    color: #f87171;
+    font-size: 0.78rem;
+    color: var(--danger);
     font-weight: 700;
 }
 
 .bm-status {
-    font-size: 0.65rem;
-    font-weight: 700;
+    font-size: 0.6875rem;
+    font-weight: 600;
     padding: 2px 7px;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
     text-transform: capitalize;
 }
 
 .bm-status.unpaid {
-    background: rgba(239, 68, 68, 0.12);
-    color: #f87171;
-    border: 1px solid rgba(239, 68, 68, 0.25);
+    background: var(--danger-bg);
+    color: var(--danger);
+    border: 1px solid var(--danger-border);
 }
 
 .bm-status.partial {
-    background: rgba(99, 102, 241, 0.12);
+    background: var(--primary-subtle);
     color: var(--primary);
-    border: 1px solid rgba(99, 102, 241, 0.25);
+    border: 1px solid var(--primary-border);
 }
 
-/* Collect button on each month row */
 .bm-collect-btn {
-    font-size: 0.7rem;
-    font-weight: 700;
+    font-size: 0.6875rem;
+    font-weight: 600;
     padding: 3px 10px;
-    border-radius: 999px;
-    background: rgba(99, 102, 241, 0.15);
+    border-radius: var(--radius-full);
+    background: var(--primary-subtle);
     color: var(--primary);
-    border: 1px solid rgba(99, 102, 241, 0.35);
+    border: 1px solid var(--primary-border);
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: all 0.15s ease-in-out;
     white-space: nowrap;
 }
 
 .bm-collect-btn:hover {
     background: var(--primary);
-    color: white;
-    border-color: var(--primary);
+    color: #ffffff;
 }
 
-/* Payment success state inside modal */
 .pay-success {
     display: flex;
     flex-direction: column;
@@ -254,7 +258,6 @@
 
 .pay-success-icon {
     color: var(--success);
-    filter: drop-shadow(0 0 10px rgba(16,185,129,0.4));
 }
 
 .pay-success p {
@@ -264,4 +267,5 @@
 }
 
 .text-success { color: var(--success); font-weight: 700; }
-.text-danger  { color: #f87171; font-weight: 700; }
+.text-danger  { color: var(--danger); font-weight: 700; }
+

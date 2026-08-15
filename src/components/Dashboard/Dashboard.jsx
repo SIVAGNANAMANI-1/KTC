@@ -178,7 +178,6 @@ const Dashboard = () => {
 
                 <div className="stat-card glass">
                     <div className="stat-icon student-icon">
-                        <span className="student-count-indicator">{totalStudents}</span>
                         <GraduationCap size={24} />
                     </div>
                     <div className="stat-content">

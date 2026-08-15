@@ -288,7 +288,7 @@ const Dashboard = () => {
                 <div className="income-stats-grid">
                   <div className="income-stat-row"><span className="stat-label">Collected:</span><span className="stat-val collected">₹{cls.collected}</span></div>
                   <div className="income-stat-row"><span className="stat-label">Pending:</span><span className="stat-val pending">₹{cls.pending}</span></div>
-                  <div className="income-stat-row expected-row"><span className="stat-label">Total Expected:</span><span className="stat-val expected">₹{cls.expected}</span></div>
+                  <div className="income-stat-row expected-row"><span className="stat-label">Expected:</span><span className="stat-val expected">₹{cls.expected}</span></div>
                 </div>
                 <div className="progress-bar-track">
                   <div className="progress-bar-fill" style={{ width: `${Math.min(100, cls.progress)}%` }} />

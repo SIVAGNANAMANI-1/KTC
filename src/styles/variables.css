@@ -1,38 +1,58 @@
 :root {
-  /* Vibrant Color Palette */
+  /* Vibrant Accents */
   --primary: #6366f1;
-  --primary-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
-  --secondary: #ec4899;
-  --accent: #f59e0b;
-  --success: #10b981;
-  --danger: #ef4444;
-  --warning: #f59e0b;
-  --info: #3b82f6;
+  --primary-hover: #4f46e5;
+  --primary-subtle: rgba(99, 102, 241, 0.25);
+  --primary-border: rgba(99, 102, 241, 0.45);
+  
+  --secondary: #000000;
+  --secondary-hover: #0a0a0c;
+  --accent: #a855f7;
+  
+  --success: #34d399;
+  --success-bg: rgba(52, 211, 153, 0.15);
+  --success-border: rgba(52, 211, 153, 0.35);
+  
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.15);
+  --danger-border: rgba(248, 113, 113, 0.35);
+  
+  --warning: #fbbf24;
+  --warning-bg: rgba(251, 191, 36, 0.15);
+  --warning-border: rgba(251, 191, 36, 0.35);
+  
+  --info: #60a5fa;
+  --info-bg: rgba(96, 165, 250, 0.15);
+  --info-border: rgba(96, 165, 250, 0.35);
 
-  /* Premium Dark Theme Neutrals */
-  --bg-color: #0f172a;
-  --card-bg: rgba(255, 255, 255, 0.05);
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --border-color: rgba(255, 255, 255, 0.1);
+  /* Deep Dark Blue Primary & Pitch Black Click/Hover Surface */
+  --bg-color: #0b132b;         /* Primary Dark Blue Page Canvas */
+  --card-bg: #1c2541;          /* Primary Dark Blue Cards & Containers */
+  --card-elevated: #000000;    /* Secondary Pitch Black Click/Hover Surface */
+  --text-main: #ffffff;        /* Pure Crisp White Main Text */
+  --text-secondary: #e2e8f0;   /* Bright White/Slate Subtext */
+  --text-muted: #cbd5e1;       /* Readable Slate Text */
+  --border-color: #2e3a59;     /* Dark Blue Borders */
+  --border-subtle: #1c2541;
 
-  /* Premium Glassmorphism */
-  --glass-bg: rgba(255, 255, 255, 0.03);
-  --glass-border: rgba(255, 255, 255, 0.08);
-  --glass-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.3);
+  /* Card Effects */
+  --glass-bg: #1c2541;
+  --glass-border: #2e3a59;
+  --glass-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
 
-  /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  /* Elevation Shadows */
+  --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.6);
+  --shadow-modal: 0 25px 50px -12px rgba(0, 0, 0, 0.9);
 
-  /* Border Radius */
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --radius-xl: 1.5rem;
+  /* Standardized Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
   --radius-full: 9999px;
 
   /* Typography */
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }

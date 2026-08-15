@@ -9,11 +9,15 @@ const StudentList = () => {
     const navigate = useNavigate();
     const { classes, students, addStudent, updateStudent, toggleStudentStatus } = useData();
 
-    const currentClass = classes.find(c => c.id === classId);
     const [searchQuery, setSearchQuery] = useState('');
     const [isStudentHistoryModalOpen, setIsStudentHistoryModalOpen] = useState(false);
     const [historySearchQuery, setHistorySearchQuery] = useState('');
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [isArchiveModalOpen, setIsArchiveModalOpen] = useState(false);
+    const [currentStudent, setCurrentStudent] = useState(null);
+    const [studentData, setStudentData] = useState({ name: '', rollNumber: '', phone: '', isScholarship: false, scholarshipFee: '' });
 
+    const currentClass = classes.find(c => c.id === classId);
     if (!currentClass) return <div>Class not found</div>;
 
     // Sort and filter students (only active and matching search)
@@ -23,11 +27,6 @@ const StudentList = () => {
         .sort((a, b) => a.name.localeCompare(b.name));
 
     const pastStudentsCount = students.filter(s => s.classId === classId && s.status === 'past').length;
-
-    const [isModalOpen, setIsModalOpen] = useState(false);
-    const [isArchiveModalOpen, setIsArchiveModalOpen] = useState(false);
-    const [currentStudent, setCurrentStudent] = useState(null);
-    const [studentData, setStudentData] = useState({ name: '', rollNumber: '', phone: '', isScholarship: false, scholarshipFee: '' });
 
     const handleSave = () => {
         if (studentData.name.trim()) {

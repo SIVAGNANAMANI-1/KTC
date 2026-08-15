@@ -216,7 +216,7 @@ const SubjectMarks = () => {
         classStudents.forEach(s => { initial[s.id] = ''; });
         // Fill with saved marks
         savedRecords.forEach(r => {
-            if (initial.hasOwnProperty(r.studentId)) {
+            if (Object.prototype.hasOwnProperty.call(initial, r.studentId)) {
                 initial[r.studentId] = r.marks;
             }
         });

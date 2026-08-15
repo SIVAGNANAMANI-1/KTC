@@ -44,9 +44,6 @@ const StaffSalary = () => {
   });
 
   // Calculate detailed salary and session statistics for each staff member
-  let totalPayroll = 0;
-  let totalClassesConducted = 0;
-
   const staffSalaryData = activeStaffList.map(member => {
     // Count attendance sessions for the member in the selected month and year
     const sessions = staffAttendance.filter(a => {
@@ -56,7 +53,6 @@ const StaffSalary = () => {
     });
 
     const classesConducted = sessions.length;
-    totalClassesConducted += classesConducted;
 
     // Calculate payout
     let monthlyPayout = 0;
@@ -66,14 +62,15 @@ const StaffSalary = () => {
       monthlyPayout = (member.ratePerClass || 0) * classesConducted;
     }
 
-    totalPayroll += monthlyPayout;
-
     return {
       ...member,
       classesConducted,
       monthlyPayout
     };
   });
+
+  const totalPayroll = staffSalaryData.reduce((acc, curr) => acc + curr.monthlyPayout, 0);
+  const totalClassesConducted = staffSalaryData.reduce((acc, curr) => acc + curr.classesConducted, 0);
 
   return (
     <div className="staff-salary-container animate-fade-in">
